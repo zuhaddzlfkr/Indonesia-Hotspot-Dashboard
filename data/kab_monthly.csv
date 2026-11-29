@@ -33427,14 +33427,14 @@ ym,provinsi,kab,titik,high,frp
 2026-11,Lampung,Tulang Bawang Barat,14,0,86.4
 2026-11,Lampung,Tulangbawang,80,2,602.4
 2026-11,Lampung,Way Kanan,27,0,202.6
-2026-11,Maluku,Buru,279,4,1725.2
+2026-11,Maluku,Buru,281,4,1734.3
 2026-11,Maluku,Buru Selatan,113,1,950.2
 2026-11,Maluku,Kepulauan Aru,195,1,817.1
 2026-11,Maluku,Kota Tual,6,0,17.7
 2026-11,Maluku,Maluku Barat Daya,151,4,1171.0
-2026-11,Maluku,Maluku Tengah,87,1,532.2
+2026-11,Maluku,Maluku Tengah,90,1,549.1
 2026-11,Maluku,Maluku Tenggara,27,0,169.2
-2026-11,Maluku,Maluku Tenggara Barat,521,7,2356.9
+2026-11,Maluku,Maluku Tenggara Barat,523,7,2372.0
 2026-11,Maluku,Seram Bagian Barat,54,1,427.9
 2026-11,Maluku,Seram Bagian Timur,64,0,128.9
 2026-11,North Kalimantan,Bulungan,66,0,479.7
@@ -33443,9 +33443,9 @@ ym,provinsi,kab,titik,high,frp
 2026-11,North Kalimantan,Nunukan,47,0,311.2
 2026-11,North Kalimantan,Tana Tidung,17,0,140.0
 2026-11,North Maluku,Halmahera Barat,94,0,555.7
-2026-11,North Maluku,Halmahera Selatan,426,6,2001.5
+2026-11,North Maluku,Halmahera Selatan,432,7,2049.1
 2026-11,North Maluku,Halmahera Tengah,183,0,765.7
-2026-11,North Maluku,Halmahera Timur,71,0,451.6
+2026-11,North Maluku,Halmahera Timur,75,0,473.6
 2026-11,North Maluku,Halmahera Utara,85,0,380.5
 2026-11,North Maluku,Kepulauan Sula,7,0,71.2
 2026-11,North Maluku,Pulau Morotai,32,0,199.3
@@ -33463,19 +33463,19 @@ ym,provinsi,kab,titik,high,frp
 2026-11,North Sulawesi,Siau Tagulandang Biaro,45,0,268.4
 2026-11,North Sumatra,Dairi,1,0,9.0
 2026-11,North Sumatra,Tapanuli Utara,2,0,14.6
-2026-11,Papua,Asmat,2,0,1.9
+2026-11,Papua,Asmat,3,0,6.1
 2026-11,Papua,Biak Numfor,4,0,14.7
 2026-11,Papua,Boven Digoel,4,0,13.6
 2026-11,Papua,Dogiyai,13,0,111.3
-2026-11,Papua,Jayapura,10,0,74.0
-2026-11,Papua,Jayawijaya,21,1,179.7
-2026-11,Papua,Keerom,21,2,182.5
-2026-11,Papua,Kepulauan Yapen,22,0,145.0
+2026-11,Papua,Jayapura,15,0,104.4
+2026-11,Papua,Jayawijaya,22,1,183.0
+2026-11,Papua,Keerom,23,2,202.8
+2026-11,Papua,Kepulauan Yapen,23,0,149.2
 2026-11,Papua,Kota Jayapura,3,0,11.4
 2026-11,Papua,Lanny Jaya,11,0,69.1
-2026-11,Papua,Mamberamo Tengah,10,1,78.4
-2026-11,Papua,Mappi,103,6,629.3
-2026-11,Papua,Merauke,7934,367,62115.0
+2026-11,Papua,Mamberamo Tengah,11,1,82.9
+2026-11,Papua,Mappi,111,6,675.5
+2026-11,Papua,Merauke,8341,369,64961.1
 2026-11,Papua,Mimika,4,0,28.0
 2026-11,Papua,Nabire,7,0,25.2
 2026-11,Papua,Nduga,3,1,56.4
@@ -33483,7 +33483,7 @@ ym,provinsi,kab,titik,high,frp
 2026-11,Papua,Puncak,5,0,38.1
 2026-11,Papua,Sarmi,1,0,3.7
 2026-11,Papua,Tolikara,6,0,30.4
-2026-11,Papua,Yahukimo,15,0,98.2
+2026-11,Papua,Yahukimo,16,0,103.4
 2026-11,Papua,Yalimo,3,0,15.1
 2026-11,Riau,Indragiri Hilir,4,0,15.8
 2026-11,Riau,Indragiri Hulu,3,0,2.4
@@ -33612,7 +33612,7 @@ ym,provinsi,kab,titik,high,frp
 2026-11,West Papua,Sorong,3,0,14.2
 2026-11,West Papua,Sorong Selatan,57,4,540.3
 2026-11,West Papua,Tambrauw,21,2,283.8
-2026-11,West Papua,Teluk Bintuni,28,2,239.2
+2026-11,West Papua,Teluk Bintuni,29,2,245.8
 2026-11,West Papua,Teluk Wondama,3,0,13.4
 2026-11,West Sulawesi,Majene,5,0,16.7
 2026-11,West Sulawesi,Mamasa,8,1,81.8
