@@ -33644,7 +33644,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Bengkulu,Kaur,2,0,16.2
 2026-12,Bengkulu,Rejang Lebong,2,0,9.8
 2026-12,Bengkulu,Seluma,1,0,10.6
-2026-12,Central Java,Cilacap,24,0,131.6
+2026-12,Central Java,Cilacap,25,1,145.1
 2026-12,Central Java,Demak,3,0,20.0
 2026-12,Central Java,Jepara,4,0,11.9
 2026-12,Central Java,Kendal,1,0,2.6
@@ -33666,19 +33666,19 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Central Kalimantan,Seruyan,6,0,48.0
 2026-12,Central Kalimantan,Sukamara,1,0,11.0
 2026-12,Central Sulawesi,Banggai,150,1,945.4
-2026-12,Central Sulawesi,Banggai Kepulauan,61,0,405.1
-2026-12,Central Sulawesi,Banggai Laut,5,0,28.0
+2026-12,Central Sulawesi,Banggai Kepulauan,62,0,411.6
+2026-12,Central Sulawesi,Banggai Laut,6,0,29.6
 2026-12,Central Sulawesi,Buol,12,0,58.2
 2026-12,Central Sulawesi,Donggala,3,0,9.3
 2026-12,Central Sulawesi,Kota Palu,3,0,10.6
 2026-12,Central Sulawesi,Morowali,85,0,531.0
-2026-12,Central Sulawesi,Morowali Utara,105,1,753.8
+2026-12,Central Sulawesi,Morowali Utara,107,1,765.0
 2026-12,Central Sulawesi,Parigi Moutong,16,0,90.6
 2026-12,Central Sulawesi,Poso,21,0,137.3
 2026-12,Central Sulawesi,Sigi,4,0,22.8
 2026-12,Central Sulawesi,Tojo Una-Una,51,0,451.7
 2026-12,Central Sulawesi,Toli-Toli,7,0,51.5
-2026-12,Di luar daratan,-,611,9,2900.1
+2026-12,Di luar daratan,-,618,9,2987.8
 2026-12,East Java,Bojonegoro,7,0,11.4
 2026-12,East Java,Gresik,6,0,19.5
 2026-12,East Java,Jember,1,0,0.9
@@ -33699,8 +33699,8 @@ ym,provinsi,kab,titik,high,frp
 2026-12,East Kalimantan,Kota Bontang,14,0,75.8
 2026-12,East Kalimantan,Kota Samarinda,16,0,77.3
 2026-12,East Kalimantan,Kutai Barat,188,2,1510.8
-2026-12,East Kalimantan,Kutai Kartanegara,333,1,2910.4
-2026-12,East Kalimantan,Kutai Timur,596,11,4103.3
+2026-12,East Kalimantan,Kutai Kartanegara,334,1,2918.8
+2026-12,East Kalimantan,Kutai Timur,599,11,4127.8
 2026-12,East Kalimantan,Mahakam Hulu,2,0,7.8
 2026-12,East Kalimantan,Paser,109,1,570.9
 2026-12,East Kalimantan,Penajam Paser Utara,7,0,23.2
@@ -33726,13 +33726,13 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Gorontalo,Gorontalo,1,0,4.7
 2026-12,Gorontalo,Gorontalo Utara,1,0,3.8
 2026-12,Gorontalo,Pohuwato,8,0,56.7
-2026-12,Jambi,Batang Hari,2,0,3.8
+2026-12,Jambi,Batang Hari,5,0,14.8
 2026-12,Jambi,Bungo,9,0,72.2
 2026-12,Jambi,Merangin,1,0,3.5
 2026-12,Jambi,Muaro Jambi,3,0,5.5
 2026-12,Jambi,Sarolangun,5,0,61.4
 2026-12,Jambi,Tanjung Jabung Barat,7,0,5.6
-2026-12,Jambi,Tebo,6,0,15.1
+2026-12,Jambi,Tebo,7,0,21.3
 2026-12,Lampung,Lampung Barat,1,0,8.8
 2026-12,Lampung,Lampung Selatan,6,0,48.5
 2026-12,Lampung,Lampung Tengah,3,0,19.3
@@ -33740,23 +33740,23 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Lampung,Lampung Utara,2,0,5.7
 2026-12,Lampung,Way Kanan,5,0,40.9
 2026-12,Maluku,Buru,5,0,29.7
-2026-12,Maluku,Buru Selatan,21,0,160.8
+2026-12,Maluku,Buru Selatan,22,0,163.0
 2026-12,Maluku,Kepulauan Aru,5,0,19.4
 2026-12,Maluku,Kota Ambon,1,0,6.2
 2026-12,Maluku,Maluku Barat Daya,23,0,118.2
 2026-12,Maluku,Maluku Tengah,9,0,43.4
 2026-12,Maluku,Maluku Tenggara Barat,17,1,87.9
 2026-12,Maluku,Seram Bagian Barat,19,0,313.1
-2026-12,Maluku,Seram Bagian Timur,18,1,83.5
+2026-12,Maluku,Seram Bagian Timur,20,1,91.4
 2026-12,North Kalimantan,Bulungan,26,1,126.0
 2026-12,North Kalimantan,Malinau,6,0,22.2
 2026-12,North Kalimantan,Nunukan,14,0,82.8
 2026-12,North Kalimantan,Tana Tidung,2,0,10.8
 2026-12,North Maluku,Halmahera Barat,45,0,350.3
-2026-12,North Maluku,Halmahera Selatan,141,0,807.4
+2026-12,North Maluku,Halmahera Selatan,143,0,820.5
 2026-12,North Maluku,Halmahera Tengah,213,0,761.4
 2026-12,North Maluku,Halmahera Timur,8,0,30.4
-2026-12,North Maluku,Halmahera Utara,12,0,55.6
+2026-12,North Maluku,Halmahera Utara,13,0,60.0
 2026-12,North Maluku,Kota Tidore Kepulauan,1,0,3.8
 2026-12,North Maluku,Pulau Morotai,1,0,12.0
 2026-12,North Maluku,Pulau Taliabu,2,0,10.9
@@ -33764,7 +33764,8 @@ ym,provinsi,kab,titik,high,frp
 2026-12,North Sulawesi,Bolaang Mongondow Selatan,2,0,26.5
 2026-12,North Sulawesi,Bolaang Mongondow Utara,5,1,32.8
 2026-12,North Sulawesi,Kota Manado,1,0,2.0
-2026-12,North Sulawesi,Siau Tagulandang Biaro,41,0,139.3
+2026-12,North Sulawesi,Minahasa,1,0,5.0
+2026-12,North Sulawesi,Siau Tagulandang Biaro,42,0,152.3
 2026-12,North Sumatra,Asahan,1,0,1.2
 2026-12,North Sumatra,Kota Sibolga,1,0,5.7
 2026-12,North Sumatra,Mandailing Natal,3,0,16.3
@@ -33780,7 +33781,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Papua,Jayapura,1,0,3.3
 2026-12,Papua,Jayawijaya,12,1,197.0
 2026-12,Papua,Keerom,3,0,11.3
-2026-12,Papua,Kepulauan Yapen,18,0,99.4
+2026-12,Papua,Kepulauan Yapen,21,0,131.5
 2026-12,Papua,Mamberamo Raya,2,0,28.7
 2026-12,Papua,Mappi,13,0,84.2
 2026-12,Papua,Merauke,1908,31,16786.0
@@ -33797,7 +33798,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Riau Islands,Karimun,2,0,14.6
 2026-12,Riau Islands,Kepulauan Anambas,1,0,3.4
 2026-12,Riau Islands,Lingga,1,0,14.2
-2026-12,South Kalimantan,Balangan,8,0,12.3
+2026-12,South Kalimantan,Balangan,9,0,18.5
 2026-12,South Kalimantan,Banjar,4,0,20.6
 2026-12,South Kalimantan,Barito Kuala,5,0,25.6
 2026-12,South Kalimantan,Hulu Sungai Selatan,24,0,102.0
@@ -33813,7 +33814,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,South Sulawesi,Kepulauan Selayar,2,0,13.6
 2026-12,South Sulawesi,Kota Palopo,3,0,22.7
 2026-12,South Sulawesi,Luwu,9,1,117.7
-2026-12,South Sulawesi,Luwu Timur,142,7,1645.1
+2026-12,South Sulawesi,Luwu Timur,144,7,1654.6
 2026-12,South Sulawesi,Luwu Utara,11,0,60.3
 2026-12,South Sulawesi,Maros,2,0,17.3
 2026-12,South Sulawesi,Pinrang,3,0,25.9
@@ -33829,7 +33830,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,South Sumatra,Muara Enim,49,0,422.6
 2026-12,South Sumatra,Musi Banyuasin,40,0,288.6
 2026-12,South Sumatra,Musi Rawas,15,0,97.0
-2026-12,South Sumatra,Musi Rawas Utara,4,1,24.4
+2026-12,South Sumatra,Musi Rawas Utara,6,1,73.5
 2026-12,South Sumatra,Ogan Ilir,24,2,245.3
 2026-12,South Sumatra,Ogan Komering Ilir,32,2,245.9
 2026-12,South Sumatra,Ogan Komering Ulu,29,1,187.4
@@ -33845,7 +33846,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,Southeast Sulawesi,Kolaka Utara,8,0,45.0
 2026-12,Southeast Sulawesi,Konawe,217,1,1364.7
 2026-12,Southeast Sulawesi,Konawe Kepulauan,8,0,47.4
-2026-12,Southeast Sulawesi,Konawe Selatan,67,0,505.0
+2026-12,Southeast Sulawesi,Konawe Selatan,68,0,518.5
 2026-12,Southeast Sulawesi,Konawe Utara,122,0,1407.9
 2026-12,Southeast Sulawesi,Kota Kendari,3,0,20.0
 2026-12,Southeast Sulawesi,Muna,3,0,16.0
@@ -33860,7 +33861,7 @@ ym,provinsi,kab,titik,high,frp
 2026-12,West Java,Subang,1,0,1.4
 2026-12,West Java,Sumedang,1,0,6.6
 2026-12,West Kalimantan,Bengkayang,3,0,22.5
-2026-12,West Kalimantan,Kapuas Hulu,3,0,22.8
+2026-12,West Kalimantan,Kapuas Hulu,6,0,57.3
 2026-12,West Kalimantan,Kayong Utara,1,0,1.0
 2026-12,West Kalimantan,Ketapang,14,1,159.8
 2026-12,West Kalimantan,Kubu Raya,5,0,31.5
@@ -33868,8 +33869,8 @@ ym,provinsi,kab,titik,high,frp
 2026-12,West Kalimantan,Melawi,2,0,8.2
 2026-12,West Kalimantan,Mempawah,2,0,10.6
 2026-12,West Kalimantan,Sanggau,13,0,80.2
-2026-12,West Kalimantan,Sekadau,4,0,17.0
-2026-12,West Kalimantan,Sintang,8,1,54.4
+2026-12,West Kalimantan,Sekadau,5,0,23.3
+2026-12,West Kalimantan,Sintang,10,1,101.2
 2026-12,West Nusa Tenggara,Bima,22,0,223.8
 2026-12,West Nusa Tenggara,Dompu,3,0,12.5
 2026-12,West Nusa Tenggara,Lombok Timur,5,0,41.0
@@ -33886,15 +33887,15 @@ ym,provinsi,kab,titik,high,frp
 2026-12,West Papua,Sorong,13,1,103.2
 2026-12,West Papua,Sorong Selatan,38,0,210.5
 2026-12,West Papua,Tambrauw,5,0,64.8
-2026-12,West Papua,Teluk Bintuni,8,0,33.4
+2026-12,West Papua,Teluk Bintuni,9,0,37.1
 2026-12,West Papua,Teluk Wondama,1,0,0.3
 2026-12,West Sulawesi,Mamasa,1,0,5.3
 2026-12,West Sulawesi,Mamuju,15,1,83.6
-2026-12,West Sulawesi,Mamuju Tengah,7,1,107.0
+2026-12,West Sulawesi,Mamuju Tengah,9,1,114.5
 2026-12,West Sulawesi,Mamuju Utara,8,0,20.4
 2026-12,West Sulawesi,Polewali Mandar,2,0,6.5
 2026-12,West Sumatra,Agam,1,0,2.0
-2026-12,West Sumatra,Dharmasraya,2,0,5.7
+2026-12,West Sumatra,Dharmasraya,4,0,17.0
 2026-12,West Sumatra,Kepulauan Mentawai,1,0,10.1
 2026-12,West Sumatra,Pasaman,1,0,20.0
 2026-12,West Sumatra,Pasaman Barat,1,0,6.9
