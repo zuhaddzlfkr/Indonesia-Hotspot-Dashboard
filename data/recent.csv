@@ -1235,3 +1235,86 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 4.16801,106.22492,2026-12-23,1749,3.03,n,Di luar daratan,-
 -7.54388,110.44307,2026-12-23,1751,3.0,n,Central Java,Magelang
 -7.54325,110.43909,2026-12-23,1751,3.0,n,Central Java,Magelang
+-4.75505,122.38194,2026-12-24,448,13.12,n,Southeast Sulawesi,Muna Barat
+-3.45479,135.29057,2026-12-24,448,10.72,n,Papua,Nabire
+-3.90124,122.41895,2026-12-24,450,6.14,n,Southeast Sulawesi,Konawe
+-2.83359,122.17963,2026-12-24,450,8.76,n,Central Sulawesi,Morowali
+-2.82965,122.17401,2026-12-24,450,11.19,n,Central Sulawesi,Morowali
+-2.8232,122.153,2026-12-24,450,5.46,n,Central Sulawesi,Morowali
+-2.60672,121.4591,2026-12-24,450,7.81,n,South Sulawesi,Luwu Timur
+-2.57842,121.37871,2026-12-24,450,30.42,n,South Sulawesi,Luwu Timur
+-2.57766,121.384,2026-12-24,450,30.42,n,South Sulawesi,Luwu Timur
+-2.57564,121.38079,2026-12-24,450,34.72,n,South Sulawesi,Luwu Timur
+-2.57483,121.38614,2026-12-24,450,34.72,n,South Sulawesi,Luwu Timur
+-2.57439,121.93991,2026-12-24,450,5.47,n,Central Sulawesi,Morowali
+-2.5003,121.58339,2026-12-24,450,9.1,n,South Sulawesi,Luwu Timur
+-2.30866,121.82085,2026-12-24,450,2.61,n,Central Sulawesi,Morowali
+-2.30703,121.82245,2026-12-24,450,5.59,n,Central Sulawesi,Morowali
+-1.52363,122.2739,2026-12-24,450,4.59,n,Central Sulawesi,Banggai
+-1.46027,127.43718,2026-12-24,450,11.13,n,North Maluku,Halmahera Selatan
+-1.45691,127.43661,2026-12-24,450,11.13,n,North Maluku,Halmahera Selatan
+-1.43851,123.35674,2026-12-24,450,2.76,n,Central Sulawesi,Banggai Kepulauan
+-1.37145,122.85999,2026-12-24,450,13.55,n,Central Sulawesi,Banggai Kepulauan
+0.66847,128.25555,2026-12-24,450,2.75,n,North Maluku,Halmahera Timur
+2.77962,125.40349,2026-12-24,450,11.94,n,North Sulawesi,Siau Tagulandang Biaro
+5.82205,114.33491,2026-12-24,453,15.69,n,Di luar daratan,-
+5.82449,114.3377,2026-12-24,453,21.6,n,Di luar daratan,-
+-8.11448,112.92595,2026-12-24,629,7.86,n,East Java,Lumajang
+-8.10993,112.92365,2026-12-24,629,7.86,n,East Java,Malang
+-7.7016,108.99491,2026-12-24,629,9.35,n,Central Java,Cilacap
+-7.5438,110.44169,2026-12-24,629,10.14,n,Central Java,Magelang
+-7.54333,110.44447,2026-12-24,629,10.14,h,Central Java,Magelang
+-3.72905,103.71844,2026-12-24,629,15.13,n,South Sumatra,Lahat
+-2.94016,115.23721,2026-12-24,629,11.2,n,South Kalimantan,Tapin
+-2.70427,103.83903,2026-12-24,629,6.45,n,South Sumatra,Musi Banyuasin
+-2.67895,103.82819,2026-12-24,629,4.77,n,South Sumatra,Musi Banyuasin
+-2.53361,103.32655,2026-12-24,629,3.9,n,South Sumatra,Musi Banyuasin
+-1.31377,111.75661,2026-12-24,629,7.93,n,Central Kalimantan,Seruyan
+-1.18391,110.71468,2026-12-24,629,4.96,n,West Kalimantan,Ketapang
+-0.48779,112.04897,2026-12-24,629,3.38,n,West Kalimantan,Melawi
+-0.48264,112.04826,2026-12-24,629,3.38,n,West Kalimantan,Melawi
+-0.41733,110.2082,2026-12-24,629,3.48,n,West Kalimantan,Sanggau
+-0.23068,111.55663,2026-12-24,629,3.88,n,West Kalimantan,Melawi
+-0.17832,110.2927,2026-12-24,631,5.13,n,West Kalimantan,Sanggau
+-0.10809,111.18177,2026-12-24,631,6.35,n,West Kalimantan,Sintang
+-0.06264,111.02703,2026-12-24,631,6.97,n,West Kalimantan,Sekadau
+-0.01662,111.67935,2026-12-24,631,3.51,n,West Kalimantan,Sintang
+-0.01487,111.72443,2026-12-24,631,4.08,n,West Kalimantan,Sintang
+0.01965,111.6469,2026-12-24,631,8.58,n,West Kalimantan,Sintang
+0.23063,110.86275,2026-12-24,631,12.76,n,West Kalimantan,Sanggau
+0.23514,110.56863,2026-12-24,631,4.46,n,West Kalimantan,Sanggau
+0.25717,110.90656,2026-12-24,631,6.11,n,West Kalimantan,Sanggau
+0.25758,110.91038,2026-12-24,631,12.3,n,West Kalimantan,Sanggau
+0.27601,110.90215,2026-12-24,631,4.14,n,West Kalimantan,Sanggau
+0.40325,109.22188,2026-12-24,631,4.81,n,West Kalimantan,Mempawah
+0.40763,109.68857,2026-12-24,631,12.71,n,West Kalimantan,Landak
+0.42427,110.14471,2026-12-24,631,15.45,n,West Kalimantan,Landak
+0.42496,110.1492,2026-12-24,631,15.45,n,West Kalimantan,Landak
+0.55257,111.27139,2026-12-24,631,10.59,n,West Kalimantan,Sekadau
+0.55788,111.64136,2026-12-24,631,3.93,n,West Kalimantan,Sintang
+0.69571,109.35588,2026-12-24,631,3.77,n,West Kalimantan,Landak
+0.90772,111.24646,2026-12-24,631,5.43,n,West Kalimantan,Sintang
+0.90814,111.24919,2026-12-24,631,6.12,n,West Kalimantan,Sintang
+1.37851,104.16023,2026-12-24,631,3.32,n,Di luar daratan,-
+1.526,109.84731,2026-12-24,631,30.23,n,Di luar daratan,-
+1.77307,103.22329,2026-12-24,631,15.63,n,Di luar daratan,-
+1.77636,103.22279,2026-12-24,631,6.36,n,Di luar daratan,-
+1.79472,103.18848,2026-12-24,631,2.27,n,Di luar daratan,-
+1.97402,109.46205,2026-12-24,631,5.49,n,West Kalimantan,Sambas
+1.9747,109.46645,2026-12-24,631,5.49,n,West Kalimantan,Sambas
+2.24949,102.41883,2026-12-24,631,7.47,n,Di luar daratan,-
+3.23612,101.44349,2026-12-24,631,2.44,n,Di luar daratan,-
+4.29,103.42523,2026-12-24,631,3.01,n,Di luar daratan,-
+4.51207,97.93612,2026-12-24,631,7.4,n,Aceh,Kota Langsa
+4.55662,103.45631,2026-12-24,631,2.66,n,Di luar daratan,-
+4.57583,103.44917,2026-12-24,631,2.64,l,Di luar daratan,-
+4.58689,103.4547,2026-12-24,631,1.75,n,Di luar daratan,-
+4.74211,113.74047,2026-12-24,631,5.18,n,Di luar daratan,-
+4.97725,112.98192,2026-12-24,631,5.21,n,Di luar daratan,-
+4.97784,112.98627,2026-12-24,631,4.99,n,Di luar daratan,-
+5.02052,115.77112,2026-12-24,631,9.45,n,Di luar daratan,-
+5.02266,115.77378,2026-12-24,631,17.74,n,Di luar daratan,-
+5.21527,114.74506,2026-12-24,631,8.85,n,Di luar daratan,-
+5.58111,100.7882,2026-12-24,631,3.5,n,Di luar daratan,-
+5.82386,114.33849,2026-12-24,631,34.04,n,Di luar daratan,-
+5.82461,114.34405,2026-12-24,631,49.35,h,Di luar daratan,-
