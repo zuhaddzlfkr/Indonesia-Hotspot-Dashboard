@@ -1,268 +1,4 @@
 latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
--8.30142,138.49025,2026-12-17,338,3.23,n,Papua,Merauke
--8.30015,138.4884,2026-12-17,338,5.75,n,Papua,Merauke
--8.2264,138.45761,2026-12-17,338,5.49,n,Papua,Merauke
--8.22139,138.45334,2026-12-17,338,5.49,n,Papua,Merauke
--8.22093,138.45691,2026-12-17,338,5.49,n,Papua,Merauke
--8.21592,138.45267,2026-12-17,338,6.67,n,Papua,Merauke
--8.21044,138.45197,2026-12-17,338,6.67,n,Papua,Merauke
--8.2045,138.45485,2026-12-17,338,5.35,n,Papua,Merauke
--8.13803,139.5128,2026-12-17,338,5.16,n,Papua,Merauke
--7.42027,140.66609,2026-12-17,338,7.29,n,Papua,Merauke
--7.4163,140.6606,2026-12-17,338,7.29,n,Papua,Merauke
--7.41562,140.6655,2026-12-17,338,7.29,n,Papua,Merauke
--10.16176,124.38207,2026-12-17,518,3.89,n,East Nusa Tenggara,Timor Tengah Selatan
--10.1612,124.38568,2026-12-17,518,3.89,n,East Nusa Tenggara,Timor Tengah Selatan
--10.15841,124.38155,2026-12-17,518,6.86,n,East Nusa Tenggara,Timor Tengah Selatan
--9.6562,124.89486,2026-12-17,518,2.44,n,East Nusa Tenggara,Malaka
--9.65561,124.8986,2026-12-17,518,2.44,n,East Nusa Tenggara,Malaka
--9.65534,124.94473,2026-12-17,518,4.44,l,East Nusa Tenggara,Malaka
--9.65219,124.89806,2026-12-17,518,2.44,n,East Nusa Tenggara,Malaka
--9.21426,125.39716,2026-12-17,518,1.84,n,Di luar daratan,-
--8.93712,117.88103,2026-12-17,520,9.11,n,West Nusa Tenggara,Sumbawa
--8.35574,120.89626,2026-12-17,520,8.13,l,East Nusa Tenggara,Manggarai Timur
--8.23866,123.53797,2026-12-17,520,7.87,l,East Nusa Tenggara,Lembata
--7.80707,112.02922,2026-12-17,520,6.82,n,East Java,Kediri
--7.70491,108.9934,2026-12-17,520,7.01,n,Central Java,Cilacap
--7.69988,108.9904,2026-12-17,520,10.83,n,Central Java,Cilacap
--7.46054,131.65398,2026-12-17,520,5.97,n,Maluku,Maluku Tenggara Barat
--7.45997,131.65727,2026-12-17,520,5.97,n,Maluku,Maluku Tenggara Barat
--7.17543,131.70291,2026-12-17,520,3.1,n,Maluku,Maluku Tenggara Barat
--4.79659,122.47775,2026-12-17,520,3.4,n,Southeast Sulawesi,Muna Barat
--4.74912,123.18214,2026-12-17,520,4.43,n,Southeast Sulawesi,Buton Utara
--4.64892,122.66492,2026-12-17,520,6.0,n,Southeast Sulawesi,Muna
--4.11584,122.96604,2026-12-17,520,3.23,n,Southeast Sulawesi,Konawe Kepulauan
--4.11332,122.96514,2026-12-17,520,4.23,n,Southeast Sulawesi,Konawe Kepulauan
--4.07051,122.99847,2026-12-17,520,5.61,n,Southeast Sulawesi,Konawe Kepulauan
--4.00498,121.78498,2026-12-17,520,1.68,n,Southeast Sulawesi,Kolaka Timur
--3.9882,122.13779,2026-12-17,520,3.79,n,Southeast Sulawesi,Konawe
--3.96057,122.03133,2026-12-17,520,10.37,n,Southeast Sulawesi,Konawe
--3.95727,122.03082,2026-12-17,520,19.28,n,Southeast Sulawesi,Konawe
--3.90396,122.42236,2026-12-17,520,4.85,n,Southeast Sulawesi,Konawe
--3.90171,122.41491,2026-12-17,520,5.01,n,Southeast Sulawesi,Konawe
--3.90118,122.41838,2026-12-17,520,4.85,n,Southeast Sulawesi,Konawe
--3.8723,122.40628,2026-12-17,520,4.02,n,Southeast Sulawesi,Konawe
--3.87177,122.40975,2026-12-17,520,4.02,n,Southeast Sulawesi,Konawe
--3.87111,122.39188,2026-12-17,520,3.2,n,Southeast Sulawesi,Konawe
--3.87058,122.39535,2026-12-17,520,3.2,n,Southeast Sulawesi,Konawe
--3.87005,122.39882,2026-12-17,520,4.09,n,Southeast Sulawesi,Konawe
--3.86952,122.40231,2026-12-17,520,4.09,n,Southeast Sulawesi,Konawe
--3.86017,121.97668,2026-12-17,520,5.12,n,Southeast Sulawesi,Konawe
--3.81501,122.42593,2026-12-17,520,9.22,n,Southeast Sulawesi,Konawe Utara
--3.74918,122.01241,2026-12-17,520,2.32,n,Southeast Sulawesi,Konawe
--3.72937,122.00941,2026-12-17,520,5.9,n,Southeast Sulawesi,Konawe
--3.50953,121.44402,2026-12-17,520,3.42,n,Southeast Sulawesi,Kolaka Timur
--3.36002,122.1305,2026-12-17,520,6.22,n,Southeast Sulawesi,Konawe Utara
--3.3149,122.13783,2026-12-17,520,8.64,n,Southeast Sulawesi,Konawe Utara
--3.31212,122.13388,2026-12-17,520,8.64,n,Southeast Sulawesi,Konawe Utara
--3.31159,122.13734,2026-12-17,520,8.64,n,Southeast Sulawesi,Konawe Utara
--3.10963,115.71049,2026-12-17,520,12.74,n,South Kalimantan,Tanah Bumbu
--3.10904,115.7144,2026-12-17,520,12.74,n,South Kalimantan,Tanah Bumbu
--3.091,122.13437,2026-12-17,520,3.83,n,Southeast Sulawesi,Konawe Utara
--2.92468,121.21848,2026-12-17,520,1.36,n,Southeast Sulawesi,Kolaka Utara
--2.90542,121.21209,2026-12-17,520,7.42,n,Southeast Sulawesi,Kolaka Utara
--2.5768,121.38063,2026-12-17,520,11.23,n,South Sulawesi,Luwu Timur
--2.5507,121.01549,2026-12-17,520,21.7,n,South Sulawesi,Luwu Timur
--2.55016,121.01894,2026-12-17,520,21.7,n,South Sulawesi,Luwu Timur
--2.54178,121.07386,2026-12-17,520,3.34,n,South Sulawesi,Luwu Timur
--2.49392,120.98948,2026-12-17,520,6.99,n,South Sulawesi,Luwu Timur
--2.49062,120.989,2026-12-17,520,14.37,n,South Sulawesi,Luwu Timur
--2.48558,121.04431,2026-12-17,520,8.7,n,South Sulawesi,Luwu Timur
--2.48229,121.04379,2026-12-17,520,3.3,n,South Sulawesi,Luwu Timur
--2.19482,132.65584,2026-12-17,520,9.84,n,West Papua,Teluk Bintuni
--2.0134,121.41873,2026-12-17,520,7.04,n,Central Sulawesi,Morowali Utara
--2.01288,121.42216,2026-12-17,520,3.87,n,Central Sulawesi,Morowali Utara
--2.01131,121.43243,2026-12-17,520,4.16,n,Central Sulawesi,Morowali Utara
--2.01113,124.50806,2026-12-17,520,7.44,n,North Maluku,Pulau Taliabu
--2.00801,121.43194,2026-12-17,520,5.91,n,Central Sulawesi,Morowali Utara
--2.12535,111.44238,2026-12-17,522,3.3,n,Central Kalimantan,Lamandau
--2.02048,120.81264,2026-12-17,522,3.47,n,Central Sulawesi,Poso
--2.00211,120.71156,2026-12-17,522,3.5,n,Central Sulawesi,Poso
--1.89473,121.21762,2026-12-17,522,4.92,n,Central Sulawesi,Morowali Utara
--1.89411,115.86741,2026-12-17,522,1.85,n,East Kalimantan,Paser
--1.85008,115.99238,2026-12-17,522,9.53,n,East Kalimantan,Paser
--1.84603,115.99162,2026-12-17,522,4.05,n,East Kalimantan,Paser
--1.7899,121.76707,2026-12-17,522,3.75,n,Central Sulawesi,Morowali Utara
--1.77538,121.05867,2026-12-17,522,2.79,n,Central Sulawesi,Morowali Utara
--1.77487,121.0621,2026-12-17,522,4.7,n,Central Sulawesi,Morowali Utara
--1.66542,121.82494,2026-12-17,522,5.71,n,Central Sulawesi,Morowali Utara
--1.63823,120.61943,2026-12-17,522,1.99,n,Central Sulawesi,Poso
--1.59642,122.07739,2026-12-17,522,4.53,n,Central Sulawesi,Banggai
--1.57063,122.22393,2026-12-17,522,5.82,n,Central Sulawesi,Banggai
--1.53114,123.23903,2026-12-17,522,10.67,n,Central Sulawesi,Banggai Kepulauan
--1.53036,122.15311,2026-12-17,522,2.21,n,Central Sulawesi,Banggai
--1.52983,122.15659,2026-12-17,522,2.21,n,Central Sulawesi,Banggai
--1.49219,123.24078,2026-12-17,522,9.19,n,Central Sulawesi,Banggai Kepulauan
--1.49072,123.43365,2026-12-17,522,5.45,n,Central Sulawesi,Banggai Kepulauan
--1.4694,123.43398,2026-12-17,522,5.43,n,Central Sulawesi,Banggai Kepulauan
--1.46266,122.39816,2026-12-17,522,4.29,n,Central Sulawesi,Banggai
--1.3608,122.39707,2026-12-17,522,6.97,n,Central Sulawesi,Banggai
--1.33585,123.54777,2026-12-17,522,3.02,n,Central Sulawesi,Banggai Kepulauan
--1.32883,122.35955,2026-12-17,522,3.57,n,Central Sulawesi,Banggai
--1.03817,120.45509,2026-12-17,522,1.88,n,Central Sulawesi,Parigi Moutong
--0.96284,122.01776,2026-12-17,522,4.83,n,Central Sulawesi,Banggai
--0.90813,122.95367,2026-12-17,522,2.68,n,Central Sulawesi,Banggai
--0.68708,114.41199,2026-12-17,522,11.62,n,Central Kalimantan,Murung Raya
-0.00848,117.41121,2026-12-17,522,6.23,n,East Kalimantan,Kutai Kartanegara
-0.03558,117.31692,2026-12-17,522,11.59,n,East Kalimantan,Kutai Kartanegara
-0.06724,115.65935,2026-12-17,522,15.19,n,East Kalimantan,Kutai Barat
-0.06778,115.66287,2026-12-17,522,15.19,n,East Kalimantan,Kutai Barat
-0.10279,116.70542,2026-12-17,522,12.4,n,East Kalimantan,Kutai Timur
-0.10772,116.73758,2026-12-17,522,7.32,n,East Kalimantan,Kutai Timur
-0.21857,117.41224,2026-12-17,522,3.22,n,East Kalimantan,Kutai Timur
-0.23116,117.39742,2026-12-17,522,23.31,n,East Kalimantan,Kutai Timur
-0.32595,116.41215,2026-12-17,522,6.01,n,East Kalimantan,Kutai Kartanegara
-0.37789,120.17018,2026-12-17,522,4.88,n,Central Sulawesi,Parigi Moutong
-0.3812,120.16973,2026-12-17,522,4.88,n,Central Sulawesi,Parigi Moutong
-0.39235,117.53625,2026-12-17,522,2.35,n,East Kalimantan,Kutai Timur
-0.40304,117.46282,2026-12-17,522,11.34,n,East Kalimantan,Kutai Timur
-0.40587,117.50478,2026-12-17,522,3.83,n,East Kalimantan,Kutai Timur
-0.40819,117.496,2026-12-17,522,4.77,n,East Kalimantan,Kutai Timur
-0.43931,117.5545,2026-12-17,522,4.37,n,East Kalimantan,Kutai Timur
-0.44291,117.55396,2026-12-17,522,4.37,n,East Kalimantan,Kutai Timur
-0.45357,117.45518,2026-12-17,522,9.25,n,East Kalimantan,Kutai Timur
-0.45476,117.53533,2026-12-17,522,10.79,n,East Kalimantan,Kutai Timur
-0.46365,117.52132,2026-12-17,522,3.14,n,East Kalimantan,Kutai Timur
-0.46725,117.52078,2026-12-17,522,3.14,n,East Kalimantan,Kutai Timur
-0.49963,122.84296,2026-12-17,522,4.69,n,Gorontalo,Gorontalo
-0.51049,127.89494,2026-12-17,522,7.61,n,North Maluku,Halmahera Tengah
-0.93718,117.18495,2026-12-17,522,5.12,n,East Kalimantan,Kutai Timur
-0.94382,117.17966,2026-12-17,522,3.36,n,East Kalimantan,Kutai Timur
-1.08107,121.43867,2026-12-17,522,2.57,n,Central Sulawesi,Buol
-1.08844,127.71664,2026-12-17,522,4.74,n,North Maluku,Halmahera Utara
-1.49356,127.63304,2026-12-17,522,6.63,n,North Maluku,Halmahera Barat
-1.49572,127.63577,2026-12-17,522,17.34,n,North Maluku,Halmahera Barat
-3.52464,113.31345,2026-12-17,522,5.68,n,Di luar daratan,-
-3.61584,113.61884,2026-12-17,522,11.39,n,Di luar daratan,-
-3.61653,113.62309,2026-12-17,522,11.39,n,Di luar daratan,-
-3.83004,114.65744,2026-12-17,522,3.72,n,Di luar daratan,-
-4.6988,114.8628,2026-12-17,522,4.16,n,Di luar daratan,-
-4.73871,113.74117,2026-12-17,525,4.3,n,Di luar daratan,-
-5.42709,114.71106,2026-12-17,525,1.96,n,Di luar daratan,-
-5.92719,116.28252,2026-12-17,525,3.31,n,Di luar daratan,-
--3.72993,103.71615,2026-12-17,703,9.07,n,South Sumatra,Lahat
-2.78648,125.37547,2026-12-17,1620,1.63,n,North Sulawesi,Siau Tagulandang Biaro
--3.90413,122.41792,2026-12-17,1622,2.08,n,Southeast Sulawesi,Konawe
--3.90313,122.41218,2026-12-17,1622,2.08,n,Southeast Sulawesi,Konawe
--3.87367,122.39945,2026-12-17,1622,3.44,n,Southeast Sulawesi,Konawe
--3.87266,122.39371,2026-12-17,1622,3.44,n,Southeast Sulawesi,Konawe
--3.86806,122.4063,2026-12-17,1622,3.13,n,Southeast Sulawesi,Konawe
--2.83156,122.17061,2026-12-17,1622,6.21,n,Central Sulawesi,Morowali
--2.8304,122.16394,2026-12-17,1622,6.21,n,Central Sulawesi,Morowali
--2.83012,122.17136,2026-12-17,1622,10.98,n,Central Sulawesi,Morowali
--2.829,122.1647,2026-12-17,1622,9.12,n,Central Sulawesi,Morowali
--2.58058,121.38725,2026-12-17,1622,7.76,n,South Sulawesi,Luwu Timur
--2.57948,121.38103,2026-12-17,1622,7.76,n,South Sulawesi,Luwu Timur
--2.57767,121.38842,2026-12-17,1622,19.24,n,South Sulawesi,Luwu Timur
--2.57354,121.38908,2026-12-17,1622,19.37,n,South Sulawesi,Luwu Timur
--2.57241,121.38261,2026-12-17,1622,19.37,h,South Sulawesi,Luwu Timur
--2.2714,121.76242,2026-12-17,1622,3.16,n,Central Sulawesi,Morowali
--1.57181,127.42954,2026-12-17,1622,3.16,n,North Maluku,Halmahera Selatan
--1.56756,127.42715,2026-12-17,1622,5.34,n,North Maluku,Halmahera Selatan
--1.56686,127.43041,2026-12-17,1622,3.48,n,North Maluku,Halmahera Selatan
--1.56261,127.42797,2026-12-17,1622,3.38,n,North Maluku,Halmahera Selatan
--1.56094,127.4251,2026-12-17,1622,3.48,n,North Maluku,Halmahera Selatan
--1.46071,127.43509,2026-12-17,1622,3.25,n,North Maluku,Halmahera Selatan
--1.46016,127.43706,2026-12-17,1622,7.13,n,North Maluku,Halmahera Selatan
--1.4557,127.43561,2026-12-17,1622,13.25,n,North Maluku,Halmahera Selatan
--1.45514,127.43749,2026-12-17,1622,7.13,n,North Maluku,Halmahera Selatan
--1.37907,122.47974,2026-12-17,1622,1.52,n,Central Sulawesi,Banggai
-0.48366,128.00267,2026-12-17,1622,4.88,n,North Maluku,Halmahera Tengah
-0.51129,127.89229,2026-12-17,1622,2.4,n,North Maluku,Halmahera Tengah
-0.51213,127.8939,2026-12-17,1622,1.86,n,North Maluku,Halmahera Tengah
-1.49607,127.63349,2026-12-17,1622,2.63,n,North Maluku,Halmahera Barat
-1.49658,127.63016,2026-12-17,1622,2.63,n,North Maluku,Halmahera Barat
-1.49726,127.62576,2026-12-17,1622,3.25,n,North Maluku,Halmahera Barat
-1.51553,127.93816,2026-12-17,1622,2.01,n,North Maluku,Halmahera Utara
--9.81946,130.26857,2026-12-17,1624,4.56,n,Di luar daratan,-
--8.54137,140.88148,2026-12-17,1624,4.39,n,Papua,Merauke
--8.54073,140.87677,2026-12-17,1624,4.39,n,Papua,Merauke
--8.52319,140.85049,2026-12-17,1624,2.7,n,Papua,Merauke
--8.52309,140.85204,2026-12-17,1624,3.68,n,Papua,Merauke
--8.3819,140.43306,2026-12-17,1624,5.62,n,Papua,Merauke
--8.3813,140.4287,2026-12-17,1624,5.21,n,Papua,Merauke
--8.38069,140.42432,2026-12-17,1624,5.21,n,Papua,Merauke
--8.37747,140.43372,2026-12-17,1624,1.55,n,Papua,Merauke
--8.37687,140.42935,2026-12-17,1624,2.82,n,Papua,Merauke
--8.2325,140.77997,2026-12-17,1624,1.26,n,Papua,Merauke
--2.57565,121.38631,2026-12-17,1802,10.45,n,South Sulawesi,Luwu Timur
--2.57488,121.38107,2026-12-17,1802,10.45,h,South Sulawesi,Luwu Timur
--2.56792,121.37695,2026-12-17,1802,2.23,n,South Sulawesi,Luwu Timur
--1.51622,114.39167,2026-12-17,1802,0.63,n,Central Kalimantan,Kapuas
--1.38132,122.48063,2026-12-17,1802,3.18,n,Central Sulawesi,Banggai
--1.24491,116.81372,2026-12-17,1802,4.17,n,Di luar daratan,-
--1.24178,116.82331,2026-12-17,1802,0.85,n,East Kalimantan,Kota Balikpapan
--0.71755,116.22536,2026-12-17,1802,0.58,n,East Kalimantan,Kutai Barat
--0.51702,117.06232,2026-12-17,1802,1.01,n,East Kalimantan,Kota Samarinda
--0.47637,115.76424,2026-12-17,1802,0.88,n,East Kalimantan,Kutai Barat
--0.47225,115.76492,2026-12-17,1802,0.96,n,East Kalimantan,Kutai Barat
--0.3305,115.87776,2026-12-17,1802,1.68,n,East Kalimantan,Kutai Barat
--0.32693,115.88219,2026-12-17,1802,1.89,n,East Kalimantan,Kutai Barat
--0.30364,117.26665,2026-12-17,1802,2.39,n,East Kalimantan,Kutai Kartanegara
--0.29939,117.26559,2026-12-17,1802,3.74,n,East Kalimantan,Kutai Kartanegara
--0.29908,117.26736,2026-12-17,1802,2.39,n,East Kalimantan,Kutai Kartanegara
--0.2835,116.05255,2026-12-17,1802,0.85,n,East Kalimantan,Kutai Barat
--0.20804,117.37552,2026-12-17,1802,3.32,n,East Kalimantan,Kutai Kartanegara
--0.20776,117.37303,2026-12-17,1802,5.85,n,East Kalimantan,Kutai Kartanegara
--0.20728,117.37077,2026-12-17,1802,3.32,n,East Kalimantan,Kutai Kartanegara
-0.06566,115.65962,2026-12-17,1802,2.26,n,East Kalimantan,Kutai Barat
-0.06595,115.65966,2026-12-17,1802,4.25,n,East Kalimantan,Kutai Barat
-0.07001,115.66035,2026-12-17,1802,14.24,h,East Kalimantan,Kutai Barat
-0.23097,117.39534,2026-12-17,1802,1.06,n,East Kalimantan,Kutai Timur
-0.24637,117.44572,2026-12-17,1802,1.47,n,East Kalimantan,Kutai Timur
-0.284,116.19145,2026-12-17,1802,0.62,n,East Kalimantan,Kutai Kartanegara
-0.30841,116.17836,2026-12-17,1802,0.99,n,East Kalimantan,Kutai Kartanegara
-0.38146,116.20556,2026-12-17,1802,0.81,n,East Kalimantan,Kutai Kartanegara
-0.38566,116.20621,2026-12-17,1802,1.18,n,East Kalimantan,Kutai Kartanegara
-0.38625,116.20238,2026-12-17,1802,1.36,n,East Kalimantan,Kutai Kartanegara
-0.41344,116.28111,2026-12-17,1802,18.57,n,East Kalimantan,Kutai Kartanegara
-0.41407,116.27722,2026-12-17,1802,36.9,n,East Kalimantan,Kutai Kartanegara
-0.41468,116.27337,2026-12-17,1802,36.9,n,East Kalimantan,Kutai Kartanegara
-0.41765,116.28184,2026-12-17,1802,18.57,n,East Kalimantan,Kutai Kartanegara
-0.41827,116.27793,2026-12-17,1802,36.9,h,East Kalimantan,Kutai Kartanegara
-0.41889,116.27404,2026-12-17,1802,36.9,n,East Kalimantan,Kutai Kartanegara
-0.42248,116.27863,2026-12-17,1802,3.61,n,East Kalimantan,Kutai Kartanegara
-0.48974,116.17887,2026-12-17,1802,1.11,n,East Kalimantan,Kutai Kartanegara
-0.50349,117.21782,2026-12-17,1802,3.17,n,East Kalimantan,Kutai Timur
-0.56927,117.4556,2026-12-17,1802,1.44,n,East Kalimantan,Kutai Timur
-0.65645,117.44196,2026-12-17,1802,1.67,n,East Kalimantan,Kutai Timur
-0.67432,117.56464,2026-12-17,1802,4.42,n,East Kalimantan,Kutai Timur
-0.67888,117.56549,2026-12-17,1802,2.43,n,East Kalimantan,Kutai Timur
-0.6842,117.56155,2026-12-17,1802,2.9,n,East Kalimantan,Kutai Timur
-0.68524,117.46604,2026-12-17,1802,1.79,n,East Kalimantan,Kutai Timur
-1.04789,117.63945,2026-12-17,1802,1.86,n,East Kalimantan,Kutai Timur
-1.04871,117.63617,2026-12-17,1802,0.95,n,East Kalimantan,Kutai Timur
-1.058,117.66534,2026-12-17,1802,1.47,n,East Kalimantan,Kutai Timur
-1.05865,117.66188,2026-12-17,1802,4.26,n,East Kalimantan,Kutai Timur
-1.06627,117.67299,2026-12-17,1802,1.28,n,East Kalimantan,Kutai Timur
-3.52279,113.3121,2026-12-17,1802,2.99,n,Di luar daratan,-
--8.92357,116.76315,2026-12-17,1804,1.01,n,West Nusa Tenggara,Sumbawa Barat
--8.11508,112.92897,2026-12-17,1804,9.83,n,East Java,Lumajang
--8.11429,112.92332,2026-12-17,1804,8.93,n,East Java,Malang
--8.1104,112.9234,2026-12-17,1804,8.93,n,East Java,Malang
--7.7026,108.99603,2026-12-17,1804,2.63,n,Central Java,Cilacap
--7.69267,108.99757,2026-12-17,1804,3.68,n,Central Java,Cilacap
--6.76334,111.96391,2026-12-17,1804,2.51,n,East Java,Tuban
--6.54741,108.09373,2026-12-17,1804,3.27,n,West Java,Indramayu
--6.48539,108.34726,2026-12-17,1804,1.3,n,West Java,Indramayu
--6.37749,108.3969,2026-12-17,1804,0.84,n,West Java,Indramayu
--3.90012,122.41893,2026-12-17,1804,5.58,n,Southeast Sulawesi,Konawe
--3.87418,122.4006,2026-12-17,1804,3.59,n,Southeast Sulawesi,Konawe
--3.8733,122.39462,2026-12-17,1804,6.6,n,Southeast Sulawesi,Konawe
--3.87064,122.40506,2026-12-17,1804,4.38,n,Southeast Sulawesi,Konawe
--3.8698,122.39906,2026-12-17,1804,3.77,n,Southeast Sulawesi,Konawe
--3.86896,122.393,2026-12-17,1804,3.77,n,Southeast Sulawesi,Konawe
--3.86833,122.4076,2026-12-17,1804,3.59,n,Southeast Sulawesi,Konawe
--2.82615,122.14317,2026-12-17,1804,3.24,n,Central Sulawesi,Morowali
--2.80798,115.31604,2026-12-17,1804,1.15,n,South Kalimantan,Hulu Sungai Selatan
--2.80587,115.31644,2026-12-17,1804,1.68,n,South Kalimantan,Hulu Sungai Selatan
--2.21295,115.49504,2026-12-17,1804,0.57,n,South Kalimantan,Tabalong
--2.20878,115.49566,2026-12-17,1804,0.57,n,South Kalimantan,Tabalong
--2.17179,115.57092,2026-12-17,1804,0.56,n,South Kalimantan,Tabalong
--2.06336,115.57094,2026-12-17,1804,0.81,n,South Kalimantan,Tabalong
--1.89647,115.86476,2026-12-17,1804,1.9,n,East Kalimantan,Paser
--1.89585,115.8608,2026-12-17,1804,2.58,n,East Kalimantan,Paser
--1.89222,115.86543,2026-12-17,1804,1.9,n,East Kalimantan,Paser
 -8.26772,140.4274,2026-12-18,319,6.4,n,Papua,Merauke
 -8.05098,140.25529,2026-12-18,319,14.65,n,Papua,Merauke
 -8.04438,140.25455,2026-12-18,319,14.65,n,Papua,Merauke
@@ -1324,3 +1060,65 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 -8.3372,140.30231,2026-12-24,1552,2.69,n,Papua,Merauke
 -8.33382,140.30286,2026-12-24,1552,2.76,n,Papua,Merauke
 -7.93665,140.75993,2026-12-24,1552,0.87,n,Papua,Merauke
+0.57191,117.45351,2026-12-24,1730,1.43,n,East Kalimantan,Kutai Timur
+0.65804,117.44525,2026-12-24,1730,1.27,n,East Kalimantan,Kutai Timur
+0.67623,117.56647,2026-12-24,1730,4.06,n,East Kalimantan,Kutai Timur
+0.68119,117.55649,2026-12-24,1730,1.26,n,East Kalimantan,Kutai Timur
+0.68479,117.46721,2026-12-24,1730,1.08,n,East Kalimantan,Kutai Timur
+0.68813,117.46771,2026-12-24,1730,1.08,n,East Kalimantan,Kutai Timur
+0.69229,117.55099,2026-12-24,1730,1.76,n,East Kalimantan,Kutai Timur
+0.80711,117.0565,2026-12-24,1730,0.57,n,East Kalimantan,Kutai Timur
+0.86435,116.84602,2026-12-24,1730,1.6,n,East Kalimantan,Kutai Timur
+0.97775,116.61488,2026-12-24,1730,0.7,n,East Kalimantan,Kutai Timur
+1.04065,117.67336,2026-12-24,1730,0.72,n,East Kalimantan,Kutai Timur
+1.06063,117.67643,2026-12-24,1730,1.37,n,East Kalimantan,Kutai Timur
+1.06451,117.67345,2026-12-24,1730,1.37,n,East Kalimantan,Kutai Timur
+1.06891,117.64542,2026-12-24,1730,0.84,n,East Kalimantan,Kutai Timur
+1.30705,116.64153,2026-12-24,1730,0.69,n,East Kalimantan,Kutai Timur
+1.49293,127.63588,2026-12-24,1730,3.23,n,North Maluku,Halmahera Barat
+1.51492,127.93935,2026-12-24,1730,0.92,n,North Maluku,Halmahera Utara
+1.51545,127.93597,2026-12-24,1730,0.92,n,North Maluku,Halmahera Utara
+2.7748,125.40872,2026-12-24,1730,4.11,n,North Sulawesi,Siau Tagulandang Biaro
+2.77931,125.40862,2026-12-24,1730,4.11,n,North Sulawesi,Siau Tagulandang Biaro
+3.28632,113.08481,2026-12-24,1730,2.53,n,Di luar daratan,-
+3.60485,112.41095,2026-12-24,1730,4.19,n,Di luar daratan,-
+5.24645,115.24219,2026-12-24,1730,4.05,n,Di luar daratan,-
+5.42692,114.71152,2026-12-24,1730,2.84,n,Di luar daratan,-
+5.61717,114.88776,2026-12-24,1730,4.87,n,Di luar daratan,-
+5.82435,114.33987,2026-12-24,1730,3.32,n,Di luar daratan,-
+5.82704,114.34007,2026-12-24,1730,4.48,n,Di luar daratan,-
+5.82848,114.34045,2026-12-24,1730,0.97,n,Di luar daratan,-
+-8.2761,123.51005,2026-12-24,1732,2.09,n,East Nusa Tenggara,Lembata
+-2.87863,122.15669,2026-12-24,1732,3.33,n,Central Sulawesi,Morowali
+-2.87554,122.16225,2026-12-24,1732,1.76,n,Central Sulawesi,Morowali
+-2.8663,122.15367,2026-12-24,1732,3.49,n,Central Sulawesi,Morowali
+-2.86398,122.1524,2026-12-24,1732,3.49,n,Central Sulawesi,Morowali
+-2.86245,122.15434,2026-12-24,1732,5.71,n,Central Sulawesi,Morowali
+-2.58186,121.38577,2026-12-24,1732,2.68,n,South Sulawesi,Luwu Timur
+-2.57885,121.39072,2026-12-24,1732,1.79,n,South Sulawesi,Luwu Timur
+-2.57817,121.38625,2026-12-24,1732,2.68,n,South Sulawesi,Luwu Timur
+-2.5775,121.38184,2026-12-24,1732,2.68,n,South Sulawesi,Luwu Timur
+-2.57516,121.3912,2026-12-24,1732,1.75,n,South Sulawesi,Luwu Timur
+-2.57448,121.38675,2026-12-24,1732,1.82,n,South Sulawesi,Luwu Timur
+-1.89519,115.86485,2026-12-24,1732,6.15,n,East Kalimantan,Paser
+-1.89474,115.8654,2026-12-24,1732,7.0,n,East Kalimantan,Paser
+-1.89414,115.86166,2026-12-24,1732,1.58,n,East Kalimantan,Paser
+-1.89175,115.86539,2026-12-24,1732,6.15,n,East Kalimantan,Paser
+-1.89116,115.86163,2026-12-24,1732,2.96,n,East Kalimantan,Paser
+-1.8883,115.86594,2026-12-24,1732,1.31,n,East Kalimantan,Paser
+-0.91253,117.11453,2026-12-24,1732,0.39,n,East Kalimantan,Kutai Kartanegara
+-0.73476,117.04138,2026-12-24,1732,2.25,n,East Kalimantan,Kutai Kartanegara
+-0.73421,117.03786,2026-12-24,1732,1.42,n,East Kalimantan,Kutai Kartanegara
+-9.74885,119.32027,2026-12-24,1734,3.33,n,East Nusa Tenggara,Sumba Barat
+-8.11589,112.92829,2026-12-24,1734,1.75,n,East Java,Lumajang
+-8.11524,112.92439,2026-12-24,1734,1.09,n,East Java,Lumajang
+-8.11165,112.92556,2026-12-24,1734,10.86,n,East Java,Lumajang
+-8.11098,112.9215,2026-12-24,1734,10.86,n,East Java,Malang
+-7.94412,112.95341,2026-12-24,1734,2.18,n,East Java,Probolinggo
+-7.70307,108.99319,2026-12-24,1734,1.43,n,Central Java,Cilacap
+4.55533,103.45982,2026-12-24,1910,1.5,n,Di luar daratan,-
+4.55591,103.45638,2026-12-24,1910,1.5,n,Di luar daratan,-
+1.22932,103.67973,2026-12-24,1912,6.04,n,Di luar daratan,-
+1.22998,103.67568,2026-12-24,1912,5.72,n,Di luar daratan,-
+1.37755,104.1615,2026-12-24,1912,2.54,n,Di luar daratan,-
+1.42845,103.95929,2026-12-24,1912,1.53,n,Di luar daratan,-
