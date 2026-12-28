@@ -67738,9 +67738,10 @@ acq_date,provinsi,titik,high,frp
 2026-12-26,Southeast Sulawesi,2,0,16.6
 2026-12-26,West Java,4,0,9.5
 2026-12-26,West Sulawesi,2,0,16.8
+2026-12-27,Aceh,1,0,1.4
 2026-12-27,Central Sulawesi,10,0,67.6
-2026-12-27,Di luar daratan,6,0,31.2
-2026-12-27,East Kalimantan,23,0,246.1
+2026-12-27,Di luar daratan,11,0,51.2
+2026-12-27,East Kalimantan,34,0,280.2
 2026-12-27,East Nusa Tenggara,1,0,5.9
 2026-12-27,Maluku,6,0,7.2
 2026-12-27,North Kalimantan,3,0,23.4
@@ -67750,4 +67751,5 @@ acq_date,provinsi,titik,high,frp
 2026-12-27,South Kalimantan,3,0,11.1
 2026-12-27,South Sulawesi,13,0,45.3
 2026-12-27,Southeast Sulawesi,2,0,4.7
+2026-12-27,West Java,3,0,3.4
 2026-12-27,West Papua,1,0,0.9
