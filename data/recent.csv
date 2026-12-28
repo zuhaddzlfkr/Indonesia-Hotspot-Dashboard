@@ -955,3 +955,73 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 -6.35416,107.31779,2026-12-27,1815,1.55,n,West Java,Karawang
 -6.34277,107.56029,2026-12-27,1815,1.19,n,West Java,Karawang
 -6.27482,107.11424,2026-12-27,1815,0.71,n,West Java,Bekasi
+-10.15691,124.38485,2026-12-28,512,5.14,n,East Nusa Tenggara,Timor Tengah Selatan
+-10.15638,124.38833,2026-12-28,512,5.14,n,East Nusa Tenggara,Timor Tengah Selatan
+-9.11029,125.86084,2026-12-28,512,3.47,n,Di luar daratan,-
+-3.87232,122.40022,2026-12-28,514,7.6,n,Southeast Sulawesi,Konawe
+-2.98623,121.58618,2026-12-28,514,2.73,n,Southeast Sulawesi,Konawe
+-2.83002,122.16766,2026-12-28,514,6.3,n,Central Sulawesi,Morowali
+-2.82897,122.17461,2026-12-28,514,7.24,n,Central Sulawesi,Morowali
+-2.82845,122.17809,2026-12-28,514,7.24,n,Central Sulawesi,Morowali
+-2.8271,122.16285,2026-12-28,514,7.03,n,Central Sulawesi,Morowali
+-2.82363,122.14104,2026-12-28,514,5.1,n,Central Sulawesi,Morowali
+-2.57492,121.38383,2026-12-28,514,72.52,n,South Sulawesi,Luwu Timur
+-2.26919,121.76216,2026-12-28,514,4.6,n,Central Sulawesi,Morowali
+-2.13574,121.43335,2026-12-28,514,2.29,n,Central Sulawesi,Morowali Utara
+-2.01204,121.41802,2026-12-28,514,5.56,n,Central Sulawesi,Morowali Utara
+-2.01149,121.42161,2026-12-28,514,4.09,n,Central Sulawesi,Morowali Utara
+-2.00987,121.4323,2026-12-28,514,7.45,n,Central Sulawesi,Morowali Utara
+-2.00651,121.43185,2026-12-28,514,4.7,n,Central Sulawesi,Morowali Utara
+-1.96404,123.80897,2026-12-28,514,5.95,n,Central Sulawesi,Banggai Laut
+-1.96071,123.80845,2026-12-28,514,5.95,n,Central Sulawesi,Banggai Laut
+-1.95408,123.80737,2026-12-28,514,4.75,n,Central Sulawesi,Banggai Laut
+-1.86216,121.08598,2026-12-28,514,1.8,n,Central Sulawesi,Morowali Utara
+-1.79407,121.73465,2026-12-28,514,3.81,n,Central Sulawesi,Morowali Utara
+-1.6289,120.65926,2026-12-28,514,3.91,n,Central Sulawesi,Poso
+-1.57467,122.23723,2026-12-28,514,3.27,n,Central Sulawesi,Banggai
+-1.56935,122.11674,2026-12-28,514,2.78,n,Central Sulawesi,Banggai
+-1.56755,122.23968,2026-12-28,514,1.52,n,Central Sulawesi,Banggai
+-1.49245,123.22418,2026-12-28,514,4.52,n,Central Sulawesi,Banggai Kepulauan
+-1.38144,122.48097,2026-12-28,514,4.02,n,Central Sulawesi,Banggai
+-1.11423,121.93179,2026-12-28,514,3.7,n,Central Sulawesi,Banggai
+-1.11356,122.00713,2026-12-28,514,12.1,n,Central Sulawesi,Banggai
+-1.10964,122.00566,2026-12-28,514,2.83,n,Central Sulawesi,Banggai
+0.50993,127.89189,2026-12-28,514,4.96,n,North Maluku,Halmahera Tengah
+0.5105,127.89562,2026-12-28,514,8.3,n,North Maluku,Halmahera Tengah
+-0.37509,117.31582,2026-12-28,516,6.87,n,East Kalimantan,Kutai Kartanegara
+-0.03793,117.44321,2026-12-28,516,6.42,n,East Kalimantan,Kutai Kartanegara
+0.04293,117.424,2026-12-28,516,5.5,n,East Kalimantan,Kota Bontang
+0.04695,117.42342,2026-12-28,516,5.5,n,East Kalimantan,Kota Bontang
+0.5908,117.00479,2026-12-28,516,5.89,n,East Kalimantan,Kutai Timur
+0.59127,116.66519,2026-12-28,516,10.57,n,East Kalimantan,Kutai Timur
+0.9315,117.83576,2026-12-28,516,5.57,n,East Kalimantan,Kutai Timur
+1.07527,117.14674,2026-12-28,516,4.38,n,East Kalimantan,Kutai Timur
+1.07666,117.14572,2026-12-28,516,2.46,n,East Kalimantan,Kutai Timur
+1.10884,117.14124,2026-12-28,516,19.0,n,East Kalimantan,Kutai Timur
+1.10933,117.14436,2026-12-28,516,8.53,n,East Kalimantan,Kutai Timur
+1.11813,117.17427,2026-12-28,516,15.46,n,East Kalimantan,Kutai Timur
+2.58671,115.86662,2026-12-28,516,56.88,n,North Kalimantan,Malinau
+2.58732,115.87048,2026-12-28,516,56.88,n,North Kalimantan,Malinau
+2.59158,115.86974,2026-12-28,516,56.88,n,North Kalimantan,Malinau
+3.28941,113.08083,2026-12-28,516,3.72,n,Di luar daratan,-
+4.25759,117.14642,2026-12-28,516,9.04,n,North Kalimantan,Nunukan
+4.74134,113.73917,2026-12-28,516,4.04,n,Di luar daratan,-
+4.97654,112.97894,2026-12-28,516,3.93,n,Di luar daratan,-
+4.97704,112.98185,2026-12-28,516,3.93,n,Di luar daratan,-
+5.2891,115.26418,2026-12-28,516,8.76,n,Di luar daratan,-
+5.29336,115.2635,2026-12-28,516,3.96,n,Di luar daratan,-
+5.35819,115.5555,2026-12-28,516,11.59,n,Di luar daratan,-
+5.36174,115.55098,2026-12-28,516,8.52,n,Di luar daratan,-
+5.36237,115.55483,2026-12-28,516,11.59,n,Di luar daratan,-
+5.42857,114.7099,2026-12-28,516,3.75,n,Di luar daratan,-
+5.52972,115.64046,2026-12-28,516,4.98,n,Di luar daratan,-
+5.53386,115.6398,2026-12-28,516,4.98,n,Di luar daratan,-
+5.66314,115.94382,2026-12-28,516,14.73,n,Di luar daratan,-
+5.66372,115.94386,2026-12-28,516,16.13,n,Di luar daratan,-
+5.66372,115.94745,2026-12-28,516,16.24,n,Di luar daratan,-
+5.66433,115.94749,2026-12-28,516,11.74,n,Di luar daratan,-
+5.66719,115.94317,2026-12-28,516,14.73,n,Di luar daratan,-
+5.66777,115.94321,2026-12-28,516,16.13,n,Di luar daratan,-
+5.93656,116.12696,2026-12-28,516,13.31,n,Di luar daratan,-
+5.93713,116.13042,2026-12-28,516,13.31,n,Di luar daratan,-
+0.95051,97.94155,2026-12-28,656,2.39,n,North Sumatra,Nias
