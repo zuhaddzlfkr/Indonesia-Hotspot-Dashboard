@@ -873,3 +873,33 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 4.97705,112.98281,2026-12-30,620,8.66,n,Di luar daratan,-
 5.29651,100.45399,2026-12-30,620,6.85,n,Di luar daratan,-
 5.93816,100.48602,2026-12-30,620,7.38,n,Di luar daratan,-
+-8.26262,140.42577,2026-12-30,1539,2.19,n,Papua,Merauke
+-7.93614,140.75893,2026-12-30,1539,1.64,n,Papua,Merauke
+-2.26997,121.76387,2026-12-30,1717,1.12,n,Central Sulawesi,Morowali
+-1.63053,121.93782,2026-12-30,1717,0.69,n,Central Sulawesi,Morowali Utara
+-1.38165,122.48081,2026-12-30,1717,1.82,n,Central Sulawesi,Banggai
+-1.00025,134.02298,2026-12-30,1717,1.3,n,West Papua,Manokwari
+0.48781,127.97634,2026-12-30,1717,1.38,n,North Maluku,Halmahera Tengah
+0.50871,127.8983,2026-12-30,1717,0.86,n,North Maluku,Halmahera Tengah
+0.50934,127.89416,2026-12-30,1717,0.86,n,North Maluku,Halmahera Tengah
+0.50996,127.89013,2026-12-30,1717,1.1,n,North Maluku,Halmahera Tengah
+0.51097,127.89249,2026-12-30,1717,2.39,n,North Maluku,Halmahera Tengah
+0.61097,116.75842,2026-12-30,1717,2.44,n,East Kalimantan,Kutai Timur
+0.61153,116.7549,2026-12-30,1717,2.44,n,East Kalimantan,Kutai Timur
+0.67706,117.56436,2026-12-30,1717,1.86,n,East Kalimantan,Kutai Timur
+0.68806,117.4689,2026-12-30,1717,1.21,n,East Kalimantan,Kutai Timur
+0.69079,117.55186,2026-12-30,1717,1.57,n,East Kalimantan,Kutai Timur
+2.7809,125.40971,2026-12-30,1717,6.8,n,North Sulawesi,Siau Tagulandang Biaro
+2.78157,125.40551,2026-12-30,1717,6.8,n,North Sulawesi,Siau Tagulandang Biaro
+-10.10238,120.70791,2026-12-30,1719,0.88,n,East Nusa Tenggara,Sumba Timur
+-9.45985,124.34645,2026-12-30,1719,0.7,n,Di luar daratan,-
+-8.9244,116.7606,2026-12-30,1719,0.86,n,West Nusa Tenggara,Sumbawa Barat
+-8.27366,123.50873,2026-12-30,1719,3.2,n,East Nusa Tenggara,Lembata
+-8.11183,112.92632,2026-12-30,1719,4.31,n,East Java,Lumajang
+-8.11113,112.92232,2026-12-30,1719,11.34,n,East Java,Malang
+-7.94169,112.95491,2026-12-30,1719,1.49,n,East Java,Probolinggo
+-7.24011,111.73193,2026-12-30,1719,1.7,n,East Java,Bojonegoro
+5.22422,97.07393,2026-12-30,1857,1.63,n,Aceh,Kota Lhokseumawe
+0.30569,99.44665,2026-12-30,1900,0.76,n,West Sumatra,Pasaman Barat
+0.30711,99.44932,2026-12-30,1900,0.8,n,West Sumatra,Pasaman Barat
+0.44108,101.89179,2026-12-30,1900,1.71,n,Riau,Pelalawan
