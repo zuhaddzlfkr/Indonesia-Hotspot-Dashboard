@@ -805,3 +805,51 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 0.44108,101.89179,2026-12-30,1900,1.71,n,Riau,Pelalawan
 -8.43836,140.40491,2026-12-31,416,5.28,n,Papua,Merauke
 -3.50813,128.5762,2026-12-31,418,4.04,n,Maluku,Maluku Tengah
+-10.10454,120.70692,2026-12-31,557,16.25,n,East Nusa Tenggara,Sumba Timur
+-10.10447,120.70868,2026-12-31,557,26.51,n,East Nusa Tenggara,Sumba Timur
+-10.09996,120.70604,2026-12-31,557,16.25,n,East Nusa Tenggara,Sumba Timur
+-10.0999,120.70777,2026-12-31,557,13.42,n,East Nusa Tenggara,Sumba Timur
+-8.39711,117.12128,2026-12-31,557,4.93,n,West Nusa Tenggara,Sumbawa
+-6.25981,106.58001,2026-12-31,559,2.72,n,Banten,Tangerang
+-6.18949,106.56281,2026-12-31,559,7.72,n,Banten,Kota Tangerang
+-6.08058,106.69035,2026-12-31,559,3.94,n,Banten,Tangerang
+-6.07124,106.66417,2026-12-31,559,4.73,n,Banten,Tangerang
+-3.72678,103.71996,2026-12-31,559,4.31,n,South Sumatra,Lahat
+-3.40384,104.50705,2026-12-31,559,7.18,n,South Sumatra,Ogan Ilir
+-3.40346,104.50912,2026-12-31,559,6.84,n,South Sumatra,Ogan Ilir
+-3.10715,103.72133,2026-12-31,559,5.18,n,South Sumatra,Musi Banyuasin
+-3.01731,103.84425,2026-12-31,559,2.77,n,South Sumatra,Musi Banyuasin
+-3.00355,103.86841,2026-12-31,559,3.88,n,South Sumatra,Musi Banyuasin
+-2.47098,103.28273,2026-12-31,559,8.33,n,South Sumatra,Musi Banyuasin
+-1.38925,122.40334,2026-12-31,559,12.17,n,Central Sulawesi,Banggai
+-1.38854,122.40785,2026-12-31,559,12.17,n,Central Sulawesi,Banggai
+-1.387,122.40279,2026-12-31,559,11.63,n,Central Sulawesi,Banggai
+-1.38624,122.40734,2026-12-31,559,11.63,n,Central Sulawesi,Banggai
+-0.14048,117.26221,2026-12-31,559,7.09,n,East Kalimantan,Kutai Kartanegara
+3.09004,117.20216,2026-12-31,559,6.44,n,North Kalimantan,Bulungan
+3.27545,113.07083,2026-12-31,559,3.17,n,Di luar daratan,-
+3.28826,113.08483,2026-12-31,559,7.75,n,Di luar daratan,-
+3.28942,113.09257,2026-12-31,559,4.76,n,Di luar daratan,-
+3.47531,116.54372,2026-12-31,559,10.28,n,North Kalimantan,Malinau
+3.52178,113.31223,2026-12-31,559,5.96,n,Di luar daratan,-
+3.54546,113.34954,2026-12-31,559,2.51,n,Di luar daratan,-
+3.60436,112.41192,2026-12-31,559,2.94,n,Di luar daratan,-
+4.83455,115.31393,2026-12-31,559,4.53,n,Di luar daratan,-
+4.8386,115.31339,2026-12-31,559,8.98,n,Di luar daratan,-
+-2.20055,102.15504,2026-12-31,601,5.77,n,Jambi,Merangin
+-1.96285,102.19561,2026-12-31,601,3.39,n,Jambi,Merangin
+-1.94868,102.21531,2026-12-31,601,3.52,n,Jambi,Merangin
+-0.33162,114.74109,2026-12-31,601,4.38,n,Central Kalimantan,Murung Raya
+0.07877,117.39806,2026-12-31,601,12.61,n,East Kalimantan,Kota Bontang
+0.08101,117.39598,2026-12-31,601,9.41,n,East Kalimantan,Kutai Timur
+0.30318,116.36686,2026-12-31,601,15.08,n,East Kalimantan,Kutai Kartanegara
+0.59156,116.66756,2026-12-31,601,12.7,n,East Kalimantan,Kutai Timur
+0.82316,117.01764,2026-12-31,601,15.43,n,East Kalimantan,Kutai Timur
+0.82939,116.9159,2026-12-31,601,1.82,n,East Kalimantan,Kutai Timur
+0.83417,117.03263,2026-12-31,601,10.07,n,East Kalimantan,Kutai Timur
+0.91448,111.15453,2026-12-31,601,6.83,n,West Kalimantan,Sintang
+1.06721,117.1703,2026-12-31,601,8.59,n,East Kalimantan,Kutai Timur
+1.30894,116.64985,2026-12-31,601,3.29,n,East Kalimantan,Kutai Timur
+1.32092,116.64407,2026-12-31,601,5.6,n,East Kalimantan,Kutai Timur
+1.3257,116.64731,2026-12-31,601,6.98,n,East Kalimantan,Kutai Timur
+1.35087,116.61581,2026-12-31,601,4.84,n,East Kalimantan,Kutai Timur
