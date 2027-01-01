@@ -735,3 +735,55 @@ latitude,longitude,acq_date,acq_time,frp,confidence,provinsi,kab
 4.97824,112.9809,2027-01-01,542,5.37,n,Di luar daratan,-
 5.53512,116.29476,2027-01-01,542,0.93,n,Di luar daratan,-
 4.05651,97.09956,2027-01-01,722,6.19,n,Aceh,Gayo Lues
+-2.27011,121.76248,2027-01-01,1639,2.08,n,Central Sulawesi,Morowali
+-2.26982,121.76178,2027-01-01,1639,3.19,n,Central Sulawesi,Morowali
+-1.57417,127.42996,2027-01-01,1639,1.72,n,North Maluku,Halmahera Selatan
+-1.57054,127.4306,2027-01-01,1639,1.72,n,North Maluku,Halmahera Selatan
+-1.56689,127.43115,2027-01-01,1639,1.72,n,North Maluku,Halmahera Selatan
+-1.56619,127.42681,2027-01-01,1639,2.43,n,North Maluku,Halmahera Selatan
+-1.56254,127.42735,2027-01-01,1639,2.43,n,North Maluku,Halmahera Selatan
+-1.55889,127.42787,2027-01-01,1639,3.1,n,North Maluku,Halmahera Selatan
+-1.53142,127.42207,2027-01-01,1639,2.1,n,North Maluku,Halmahera Selatan
+-1.45909,127.43761,2027-01-01,1639,7.08,n,North Maluku,Halmahera Selatan
+-1.45541,127.43803,2027-01-01,1639,7.08,n,North Maluku,Halmahera Selatan
+-1.25131,122.59113,2027-01-01,1639,4.94,n,Central Sulawesi,Banggai
+0.49035,127.98418,2027-01-01,1639,1.4,n,North Maluku,Halmahera Tengah
+0.50854,127.89177,2027-01-01,1639,1.34,n,North Maluku,Halmahera Tengah
+0.51151,127.89661,2027-01-01,1639,1.76,n,North Maluku,Halmahera Tengah
+0.51218,127.89233,2027-01-01,1639,1.76,n,North Maluku,Halmahera Tengah
+1.49252,127.63161,2027-01-01,1639,2.79,n,North Maluku,Halmahera Barat
+1.49627,127.63209,2027-01-01,1639,2.79,n,North Maluku,Halmahera Barat
+1.4994,127.63669,2027-01-01,1639,1.98,n,North Maluku,Halmahera Barat
+1.50396,127.63196,2027-01-01,1639,1.98,n,North Maluku,Halmahera Barat
+-2.58022,121.38761,2027-01-01,1641,7.79,n,South Sulawesi,Luwu Timur
+-2.57971,121.38451,2027-01-01,1641,7.79,n,South Sulawesi,Luwu Timur
+-2.57919,121.38137,2027-01-01,1641,10.94,n,South Sulawesi,Luwu Timur
+-2.57867,121.3782,2027-01-01,1641,10.94,n,South Sulawesi,Luwu Timur
+-2.57544,121.39185,2027-01-01,1641,2.38,n,South Sulawesi,Luwu Timur
+-2.57493,121.38876,2027-01-01,1641,7.79,n,South Sulawesi,Luwu Timur
+-2.57441,121.38562,2027-01-01,1641,7.79,n,South Sulawesi,Luwu Timur
+-2.57388,121.38239,2027-01-01,1641,10.94,h,South Sulawesi,Luwu Timur
+-2.57335,121.3792,2027-01-01,1641,10.94,n,South Sulawesi,Luwu Timur
+-2.57282,121.37601,2027-01-01,1641,3.1,n,South Sulawesi,Luwu Timur
+-9.47755,124.63499,2027-01-01,1643,1.07,n,East Nusa Tenggara,Timor Tengah Utara
+-9.47594,124.63772,2027-01-01,1643,0.58,n,East Nusa Tenggara,Timor Tengah Utara
+2.73966,102.39661,2027-01-01,1819,1.01,n,Di luar daratan,-
+4.28267,103.43048,2027-01-01,1819,0.88,n,Di luar daratan,-
+4.28539,103.43214,2027-01-01,1819,0.78,n,Di luar daratan,-
+4.29057,103.42735,2027-01-01,1819,0.9,n,Di luar daratan,-
+4.98,112.98197,2027-01-01,1819,2.93,n,Di luar daratan,-
+5.37341,104.89596,2027-01-01,1819,2.9,n,Di luar daratan,-
+5.42743,114.71286,2027-01-01,1819,6.68,n,Di luar daratan,-
+5.42814,114.71246,2027-01-01,1819,7.16,n,Di luar daratan,-
+5.44651,105.382,2027-01-01,1819,2.37,n,Di luar daratan,-
+5.44707,105.37838,2027-01-01,1819,2.37,n,Di luar daratan,-
+5.50115,105.20731,2027-01-01,1819,2.89,n,Di luar daratan,-
+5.51812,115.68391,2027-01-01,1819,0.53,n,Di luar daratan,-
+5.55048,104.77149,2027-01-01,1819,2.91,n,Di luar daratan,-
+5.64499,104.97897,2027-01-01,1819,3.24,n,Di luar daratan,-
+-3.72732,103.71962,2027-01-01,1821,2.67,n,South Sumatra,Lahat
+-3.26064,103.36979,2027-01-01,1821,1.3,n,South Sumatra,Musi Rawas
+-2.53546,103.38141,2027-01-01,1821,0.55,n,South Sumatra,Musi Banyuasin
+-1.56375,103.69596,2027-01-01,1821,0.69,n,Jambi,Muaro Jambi
+1.37145,101.22278,2027-01-01,1821,1.0,n,Riau,Bengkalis
+2.26563,102.12601,2027-01-01,1821,2.15,n,Di luar daratan,-
